@@ -108,3 +108,4 @@ productSchema.index({ storeId: 1, name: 1 });
 productSchema.index({ storeId: 1, barcode: 1 });
 
 module.exports = mongoose.model('Product', productSchema);
+
