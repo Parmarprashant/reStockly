@@ -35,3 +35,4 @@ function requireStore(req, res, next) {
 }
 
 module.exports = { requireAuth, requireStore };
+
