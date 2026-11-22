@@ -1,0 +1,14 @@
+# Installed packages (always reinstalled with npm install).
+node_modules/
+
+# Private settings, including secrets like the Gemini API key.
+.env
+
+# Log files created by npm when something crashes.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Files that macOS and Windows create automatically.
+.DS_Store
+Thumbs.db
