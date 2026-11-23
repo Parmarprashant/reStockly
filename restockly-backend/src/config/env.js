@@ -67,3 +67,4 @@ if (config.nodeEnv === 'production' && config.jwtAccessSecret === 'dev-only-acce
 }
 
 module.exports = config;
+
