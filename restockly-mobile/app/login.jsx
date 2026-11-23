@@ -105,3 +105,4 @@ const styles = StyleSheet.create({
   segmentText: { fontSize: fonts.body, fontWeight: weights.semibold, color: colors.textMuted },
   segmentTextActive: { color: colors.primary }
 });
+
