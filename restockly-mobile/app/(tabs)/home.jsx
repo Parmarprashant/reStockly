@@ -120,3 +120,4 @@ const styles = StyleSheet.create({
   statValue: { fontSize: fonts.small, fontWeight: weights.bold, color: colors.text, width: 24, textAlign: 'right' },
   grid: { flexDirection: 'row', gap: spacing.md, marginBottom: spacing.lg }, col: { flex: 1, gap: spacing.md }
 });
+
