@@ -98,3 +98,4 @@ async function findOwnProduct(productId, storeId) {
 }
 
 module.exports = { buildProductReply, readProductFields, supplierIsInStore, findOwnProduct };
+
