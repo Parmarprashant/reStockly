@@ -89,3 +89,4 @@ export default function NewSaleScreen() {
 }
 
 const styles = StyleSheet.create({ noticeRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm }, sectionTitle: { fontSize: fonts.heading, fontWeight: weights.bold, color: colors.text, marginTop: spacing.md, marginBottom: spacing.sm }, notice: { fontSize: fonts.body, fontWeight: weights.semibold, color: colors.ok }, warning: { fontSize: fonts.small, color: colors.soon, marginTop: spacing.xs }, errorText: { fontSize: fonts.small, fontWeight: weights.medium, color: colors.critical } });
+
