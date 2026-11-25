@@ -124,3 +124,4 @@ const styles = StyleSheet.create({
   barLabel: { fontSize: 10, color: colors.textMuted, marginTop: spacing.xs, height: 14 },
   sectionTitle: { fontSize: fonts.heading, fontWeight: weights.bold, color: colors.text, marginTop: spacing.sm, marginBottom: spacing.md }
 });
+
