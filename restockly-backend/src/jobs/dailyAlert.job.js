@@ -147,3 +147,4 @@ function startDailyAlertJob(options) {
 }
 
 module.exports = { ALERT_JOB_NAME, DEFAULT_SCHEDULE, runDailyAlertJob, startDailyAlertJob, processStore };
+
