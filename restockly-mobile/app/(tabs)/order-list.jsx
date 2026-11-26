@@ -106,3 +106,4 @@ export default function OrderListScreen() {
 }
 
 const styles = StyleSheet.create({ notice: { fontSize: fonts.small, color: colors.critical }, summaryLabel: { fontSize: fonts.heading, fontWeight: weights.bold, color: colors.text, marginBottom: spacing.md }, summaryRow: { flexDirection: 'row', alignItems: 'center' }, badgeGap: { width: spacing.md }, switchRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: spacing.lg }, switchLabel: { fontSize: fonts.body, color: colors.text }, supplierName: { fontSize: fonts.heading, fontWeight: weights.bold, color: colors.text }, hint: { fontSize: fonts.small, color: colors.textMuted, marginTop: spacing.md } });
+
