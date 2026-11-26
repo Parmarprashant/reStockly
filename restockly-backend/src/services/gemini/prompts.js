@@ -62,3 +62,4 @@ function buildAlertPrompt(input) {
 }
 
 module.exports = { buildAlertPrompt, describeLanguage, LANGUAGE_NAMES };
+
