@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "ReStockly",
+    "slug": "restockly",
+    "scheme": "restockly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.restockly.app",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "ReStockly connects to your shop's own server on your local Wi-Fi network.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.restockly.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-notifications",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "ReStockly uses the camera to read product barcodes. Nothing is saved or sent anywhere.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "ReStockly uses your location only to fill in your shop's city. Nothing is saved or sent anywhere."
+        }
+      ]
+    ]
+  }
+}
