@@ -122,3 +122,4 @@ async function getSale(req, res, next) {
 }
 
 module.exports = { createSale, listSales, getSale };
+
