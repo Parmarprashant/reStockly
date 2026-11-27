@@ -132,3 +132,4 @@ const styles = StyleSheet.create({
   notice: { fontSize: fonts.body, fontWeight: weights.semibold, color: colors.ok, flex: 1 },
   errorText: { fontSize: fonts.small, fontWeight: weights.medium, color: colors.critical }
 });
+
