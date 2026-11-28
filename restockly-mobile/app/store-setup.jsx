@@ -117,3 +117,4 @@ export default function StoreSetupScreen() {
 const styles = StyleSheet.create({
   locationError: { fontSize: fonts.small, fontWeight: weights.medium, color: colors.critical, marginTop: spacing.sm }
 });
+
