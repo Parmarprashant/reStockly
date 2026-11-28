@@ -124,3 +124,4 @@ const styles = StyleSheet.create({
   sectionTitle: { fontSize: fonts.heading, fontWeight: weights.bold, color: colors.text, marginBottom: spacing.md },
   version: { fontSize: fonts.small, color: colors.textMuted, textAlign: 'center', marginTop: spacing.xl }
 });
+
